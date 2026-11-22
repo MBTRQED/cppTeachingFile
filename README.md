@@ -29,6 +29,10 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 | [tutorial/01-hello.md](tutorial/01-hello.md) | Day 1：装 VS、写第一个程序、看懂编译错误 | ✅ |
 | [tutorial/02-read-file.md](tutorial/02-read-file.md) | Day 2：读文件、统计行数/字符数 | ✅ |
 | [tutorial/03-tokenize.md](tutorial/03-tokenize.md) | Day 3：分词、Token 结构体 | ✅ |
+| [tutorial/04-split-files.md](tutorial/04-split-files.md) | Day 4：拆成 `text.h` / `text.cpp`，理解多文件工程 | ✅ |
+| [tutorial/05-json-output.md](tutorial/05-json-output.md) | Day 5：输出 JSON，打通 Python | ✅ |
+| [tutorial/06-python-ui.md](tutorial/06-python-ui.md) | Day 6：60 行 Tkinter 界面 | ✅ |
+| [tutorial/07-week1-review.md](tutorial/07-week1-review.md) | Day 7：复盘、入库、数行数 | ✅ |
 
 ---
 
@@ -36,11 +40,11 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 
 - [x] **Day 1** — Hello World、`C2059` / `LNK2019` 错误识别
 - [x] **Day 2** — `ifstream` + `getline`，能统计行数与字符数
-- [ ] Day 3 — 分词
-- [ ] Day 4 — 结构体 Token
+- [ ] Day 3 — 分词（Token 结构体 + 状态机）
+- [ ] Day 4 — 拆分 `text.h` / `text.cpp`
 - [ ] Day 5 — 输出 JSON
 - [ ] Day 6 — Python 界面
-- [ ] Day 7 — 复盘提交
+- [ ] Day 7 — 复盘与入库
 
 ---
 
