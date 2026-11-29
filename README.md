@@ -33,6 +33,10 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 | [tutorial/05-json-output.md](tutorial/05-json-output.md) | Day 5：输出 JSON，打通 Python | ✅ |
 | [tutorial/06-python-ui.md](tutorial/06-python-ui.md) | Day 6：60 行 Tkinter 界面 | ✅ |
 | [tutorial/07-week1-review.md](tutorial/07-week1-review.md) | Day 7：复盘、入库、数行数 | ✅ |
+| [tutorial/08-scorer-dp.md](tutorial/08-scorer-dp.md) | Day 8：规则打分 + 动态规划切块 | ✅ |
+| [tutorial/09-model-inference.md](tutorial/09-model-inference.md) | Day 9：把训练好的模型接进 C++（136 维特征） | ✅ |
+| [tutorial/10-timer-report.md](tutorial/10-timer-report.md) | Day 10：计时器状态机 + 跟读报告 | ✅ |
+| [tutorial/11-architecture.md](tutorial/11-architecture.md) | Day 11：整体架构、四个模式、扩展方式 | ✅ |
 
 ---
 
@@ -40,11 +44,15 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 
 - [x] **Day 1** — Hello World、`C2059` / `LNK2019` 错误识别
 - [x] **Day 2** — `ifstream` + `getline`，能统计行数与字符数
-- [ ] Day 3 — 分词（Token 结构体 + 状态机）
-- [ ] Day 4 — 拆分 `text.h` / `text.cpp`
-- [ ] Day 5 — 输出 JSON
-- [ ] Day 6 — Python 界面
-- [ ] Day 7 — 复盘与入库
+- [x] **Day 3** — 分词（`Token` 结构体 + 状态机）
+- [x] **Day 4** — 拆分 `text.h` / `text.cpp`
+- [x] **Day 5** — 输出 JSON
+- [x] **Day 6** — Python 界面
+- [x] **Day 7** — 复盘与入库
+- [x] **Day 8** — 规则打分 + DP 切块
+- [x] **Day 9** — 模型推理（C++ 与 Python 逐位一致）
+- [x] **Day 10** — 计时器 + 跟读报告
+- [x] **Day 11** — 架构总览
 
 ---
 
