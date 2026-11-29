@@ -37,6 +37,7 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 | [tutorial/09-model-inference.md](tutorial/09-model-inference.md) | Day 9：把训练好的模型接进 C++（136 维特征） | ✅ |
 | [tutorial/10-timer-report.md](tutorial/10-timer-report.md) | Day 10：计时器状态机 + 跟读报告 | ✅ |
 | [tutorial/11-architecture.md](tutorial/11-architecture.md) | Day 11：整体架构、四个模式、扩展方式 | ✅ |
+| [tutorial/12-unit-tests.md](tutorial/12-unit-tests.md) | Day 12：单元测试（25 个用例、断言宏） | 📖 待实现 |
 
 ---
 
