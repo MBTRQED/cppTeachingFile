@@ -46,6 +46,7 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 | [tutorial/18-ner.md](tutorial/18-ner.md) | Day 18：人名识别与边界修正 | ✅ |
 | [tutorial/19-web-highlight.md](tutorial/19-web-highlight.md) | Day 19：网页荧光笔渲染 | ✅ |
 | [tutorial/20-model-iteration.md](tutorial/20-model-iteration.md) | Day 20：模型迭代与实验方法 | ✅ |
+| [tutorial/21-design-splitting.md](tutorial/21-design-splitting.md) | Day 21：文件怎么拆——规划思路 | ✅ |
 
 ---
 
@@ -70,6 +71,7 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 - [x] **Day 18** — 人名识别
 - [x] **Day 19** — 网页荧光笔渲染
 - [x] **Day 20** — 模型迭代与实验方法
+- [x] **Day 21** — 文件拆分与规划
 
 ---
 
