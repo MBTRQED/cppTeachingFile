@@ -38,6 +38,14 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 | [tutorial/10-timer-report.md](tutorial/10-timer-report.md) | Day 10：计时器状态机 + 跟读报告 | ✅ |
 | [tutorial/11-architecture.md](tutorial/11-architecture.md) | Day 11：整体架构、四个模式、扩展方式 | ✅ |
 | [tutorial/12-unit-tests.md](tutorial/12-unit-tests.md) | Day 12：单元测试（25 个用例、断言宏） | 📖 待实现 |
+| [tutorial/13-dictionary-pos.md](tutorial/13-dictionary-pos.md) | Day 13：词典与词性标注 | ✅ |
+| [tutorial/14-stats.md](tutorial/14-stats.md) | Day 14：语料统计 | ✅ |
+| [tutorial/15-sentence-splitting.md](tutorial/15-sentence-splitting.md) | Day 15：句内断句、缩写合并、`-o` 输出 | ✅ |
+| [tutorial/16-strong-punct.md](tutorial/16-strong-punct.md) | Day 16：分号/冒号与数字冒号 | ✅ |
+| [tutorial/17-quotes.md](tutorial/17-quotes.md) | Day 17：引号合并与嵌套 | ✅ |
+| [tutorial/18-ner.md](tutorial/18-ner.md) | Day 18：人名识别与边界修正 | ✅ |
+| [tutorial/19-web-highlight.md](tutorial/19-web-highlight.md) | Day 19：网页荧光笔渲染 | ✅ |
+| [tutorial/20-model-iteration.md](tutorial/20-model-iteration.md) | Day 20：模型迭代与实验方法 | ✅ |
 
 ---
 
@@ -54,6 +62,14 @@ Python 界面：语块高亮、逐块计时、WPM 报告
 - [x] **Day 9** — 模型推理（C++ 与 Python 逐位一致）
 - [x] **Day 10** — 计时器 + 跟读报告
 - [x] **Day 11** — 架构总览
+- [x] **Day 13** — 词典与词性标注
+- [x] **Day 14** — 语料统计
+- [x] **Day 15** — 句内断句与文件输出
+- [x] **Day 16** — 分号/冒号断句
+- [x] **Day 17** — 引号合并
+- [x] **Day 18** — 人名识别
+- [x] **Day 19** — 网页荧光笔渲染
+- [x] **Day 20** — 模型迭代与实验方法
 
 ---
 
